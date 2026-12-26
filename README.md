@@ -18,7 +18,7 @@ index.html            页面结构与文案
 css/styles.css        设计变量、雾景、组件、响应式
 js/main.js            交互（渐进增强，关闭 JS 内容仍可读）
 assets/fonts/         自托管字体（woff2）
-assets/img/           头像与 12 张项目首页截图（webp）
+assets/img/           头像与 13 张项目首页截图（webp）
 favicon.svg           站点图标
 ```
 
